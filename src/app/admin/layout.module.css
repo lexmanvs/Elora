@@ -63,7 +63,8 @@
 
 .logoutBtn:hover {
   background-color: rgba(217, 83, 79, 0.1);
-}
+}  
+
 
 @media (max-width: 768px) {
   .layout {
